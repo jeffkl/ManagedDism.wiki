@@ -2,6 +2,8 @@
 
 The DISM API files are available in all Windows® 8 operating systems. You can also run DISM API applications on any Windows operating system that is supported by the Windows ADK. You must install the Windows ADK in order to run DISM API applications on these operating systems. For more information about supported operating systems, see the [Windows® Assessment and Deployment Kit (Windows ADK) Technical Reference](http://go.microsoft.com/fwlink/?LinkId=206587).
 
+## [Examples](https://github.com/josemesona/ManagedDism/wiki/Examples)
+
 ## How to use the wrapper
 
 Install the [NuGet package](https://www.nuget.org/packages/Microsoft.Dism/):
