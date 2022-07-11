@@ -16,6 +16,8 @@ Alternatively, download the compiled binaries or source code and add a reference
 
 The wrapper is as close to the native DismApi as possible. Most methods in the DismApi class should mirror the functions in the DismApi. Managed classes are used in place of the native structs and I tried to keep the property names the same. I also included XML doc comments on every class, method, and property which should help with development.
 
+## Initializing DISMAPI
+
 You'll need to initialize the DismApi first (don't forget to call Shutdown() at the end of your program)
 
 ``` C#
@@ -23,6 +25,8 @@ DismApi.Initialize(DismLogLevel.LogErrors);
 
 DismApi.Shutdown();
 ```
+
+## List Images
 
 An example on how to list the images contained in a WIM file:
 
@@ -56,6 +60,8 @@ finally
 	DismApi.Shutdown();
 }
 ```
+
+## Mounting Images
 
 An example on how to mount an image, list the features, and unmount it:
 
