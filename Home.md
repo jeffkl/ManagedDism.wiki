@@ -9,7 +9,9 @@ The DISM API files are available in all Windows® 8 operating systems. You can a
 Install the [NuGet package](https://www.nuget.org/packages/Microsoft.Dism/):
 
 ```
-Install-Package Microsoft.Dism
+<ItemGroup>
+  <PackageReference Include="Microsoft.Dism" Version="<version>" />
+</ItemGroup>
 ```
 
 Alternatively, download the compiled binaries or source code and add a reference to the assembly in Visual Studio. You can then call methods in the DismApi class.
